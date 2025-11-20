@@ -9,6 +9,7 @@ C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\De
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Azure.Core.dll
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Azure.Identity.dll
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Humanizer.dll
+C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Microsoft.Build.Locator.dll
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
@@ -154,6 +155,7 @@ C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\De
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.csproj.CoreCompileInputs.cache
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.sourcelink.json
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -169,4 +171,3 @@ C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\De
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.pdb
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\VehicleService.genruntimeconfig.cache
 C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\obj\Debug\net8.0\ref\VehicleService.dll
-C:\Users\2440526\source\repos\VehicleServiceBookingProject\VehicleService\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll

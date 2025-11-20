@@ -4,6 +4,7 @@ namespace VehicleService.Models
 {
     public class Vehicle
     {
+        //if we give Id after class name it automatically accepts it as primary key
         public int VehicleId { get; set; }
 
         [Required]

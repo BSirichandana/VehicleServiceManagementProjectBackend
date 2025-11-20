@@ -21,20 +21,8 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowReactApp",
         policy => policy.AllowAnyOrigin().AllowAnyMethod().AllowAnyHeader());
 });
-builder.Services.AddHttpClient("UserService", client =>
-{
-    client.BaseAddress = new Uri("http://localhost:5246/api/users/");
-});
+builder.Services.AddHttpClient();
 
-builder.Services.AddHttpClient("VehicleService", client =>
-{
-    client.BaseAddress = new Uri("http://localhost:5023/api/vehicles/");
-});
-
-builder.Services.AddHttpClient("ServiceCenterService", client =>
-{
-    client.BaseAddress = new Uri("http://localhost:5249/api/servicecenter/");
-});
 // JWT Authentication
 var jwtSettings = builder.Configuration.GetSection("Jwt");
 var key = jwtSettings["Key"];

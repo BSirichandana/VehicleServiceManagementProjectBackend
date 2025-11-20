@@ -9,6 +9,18 @@
       {
         "Path": "VehicleService\\VehicleService.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "ServiceCenterService\\ServiceCenterService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BookingService.cs\\BookingService.cs.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "InvoiceService.cs\\InvoiceService.cs.csproj",
+        "Action": "Start"
       }
     ]
   }

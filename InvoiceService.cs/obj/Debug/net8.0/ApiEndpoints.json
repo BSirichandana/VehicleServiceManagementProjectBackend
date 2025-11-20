@@ -40,5 +40,52 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceService.cs.Controllers.InvoiceController",
+    "Method": "UpdateInvoice",
+    "RelativePath": "api/Invoice/{invoiceId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "invoiceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedInvoice",
+        "Type": "InvoiceService.cs.Models.Invoice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceService.cs.Controllers.InvoiceController",
+    "Method": "GetInvoiceByBookingId",
+    "RelativePath": "api/Invoice/byBooking/{bookingId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bookingId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceService.cs.Controllers.InvoiceController",
+    "Method": "GetUserInvoices",
+    "RelativePath": "api/Invoice/user",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   }
 ]

@@ -1,95 +1,4 @@
-﻿//using Microsoft.AspNetCore.Http;
-//using Microsoft.AspNetCore.Mvc;
-//using ServiceCenterService.Data;
-//using ServiceCenterService.Models;
-
-//namespace ServiceCenterService.Controllers
-//{
-//    [Route("api/[controller]")]
-//    [ApiController]
-//    public class ServiceCenterController : ControllerBase
-//    {
-
-//        private readonly ServiceCenterDbContext _context;
-
-//        public ServiceCenterController(ServiceCenterDbContext context)
-//        {
-//            _context = context;
-//        }
-
-//        // ✅ Service Center Endpoints
-//        [HttpPost("add-center")]
-//        public IActionResult AddServiceCenter([FromBody] ServiceCenter center)
-//        {
-//            _context.ServiceCenters.Add(center);
-//            _context.SaveChanges();
-//            return CreatedAtAction(nameof(GetServiceCenterById), new { id = center.ServiceCenterId }, center);
-//        }
-
-//        [HttpGet("center/{id}")]
-//        public IActionResult GetServiceCenterById(int id)
-//        {
-//            var center = _context.ServiceCenters.Find(id);
-//            if (center == null) return NotFound();
-//            return Ok(center);
-//        }
-
-//        [HttpGet("centers")]
-//        public IActionResult GetAllServiceCenters()
-//        {
-//            return Ok(_context.ServiceCenters.ToList());
-//        }
-
-//        // ✅ Mechanic Endpoints
-//        [HttpPost("add-mechanic")]
-//        public IActionResult AddMechanic([FromBody] Mechanic mechanic)
-//        {
-//            _context.Mechanics.Add(mechanic);
-//            _context.SaveChanges();
-//            return CreatedAtAction(nameof(GetMechanicById), new { id = mechanic.MechanicId }, mechanic);
-//        }
-
-//        [HttpGet("mechanic/{id}")]
-//        public IActionResult GetMechanicById(int id)
-//        {
-//            var mechanic = _context.Mechanics.Find(id);
-//            if (mechanic == null) return NotFound();
-//            return Ok(mechanic);
-//        }
-
-//        [HttpGet("mechanics")]
-//        public IActionResult GetAllMechanics()
-//        {
-//            return Ok(_context.Mechanics.ToList());
-//        }
-
-//        // ✅ Service Type Endpoints
-//        [HttpPost("add-service-type")]
-//        public IActionResult AddServiceType([FromBody] ServiceType serviceType)
-//        {
-//            _context.ServiceTypes.Add(serviceType);
-//            _context.SaveChanges();
-//            return CreatedAtAction(nameof(GetServiceTypeById), new { id = serviceType.ServiceTypeId }, serviceType);
-//        }
-
-//        [HttpGet("service-type/{id}")]
-//        public IActionResult GetServiceTypeById(int id)
-//        {
-//            var serviceType = _context.ServiceTypes.Find(id);
-//            if (serviceType == null) return NotFound();
-//            return Ok(serviceType);
-//        }
-
-//        [HttpGet("service-types")]
-//        public IActionResult GetAllServiceTypes()
-//        {
-//            return Ok(_context.ServiceTypes.ToList());
-//        }
-
-//    }
-//}
-
-
+﻿
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -140,12 +49,7 @@ namespace ServiceCenterService.Controllers
             return Ok(center);
         }
 
-        //[HttpGet("centers")]
-        //[AllowAnonymous]
-        //public IActionResult GetAllServiceCenters()
-        //{
-        //    return Ok(_context.ServiceCenters.ToList());
-        //}
+       
         [HttpPut("update-center/{id}")]
         [Authorize(Roles = "Admin")]
         public IActionResult UpdateServiceCenter(int id, [FromBody] ServiceCenter updatedCenter)
@@ -204,12 +108,7 @@ namespace ServiceCenterService.Controllers
             return Ok(mechanic);
         }
 
-        //[HttpGet("mechanics")]
-        //[AllowAnonymous]
-        //public IActionResult GetAllMechanics()
-        //{
-        //    return Ok(_context.Mechanics.ToList());
-        //}
+       
         [HttpPut("update-mechanic/{id}")]
         [Authorize(Roles = "Admin")]
         public IActionResult UpdateMechanic(int id, [FromBody] Mechanic updatedMechanic)
@@ -267,12 +166,7 @@ namespace ServiceCenterService.Controllers
             return Ok(serviceType);
         }
 
-        //[HttpGet("service-types")]
-        //[AllowAnonymous]
-        //public IActionResult GetAllServiceTypes()
-        //{
-        //    return Ok(_context.ServiceTypes.ToList());
-        //}
+       
         [HttpPut("update-service-type/{id}")]
         [Authorize(Roles = "Admin")]
         public IActionResult UpdateServiceType(int id, [FromBody] ServiceType updatedType)
@@ -301,30 +195,7 @@ namespace ServiceCenterService.Controllers
             _context.SaveChanges();
             return NoContent();
         }
-        //[HttpPost("assign-service-type")]
-        //[Authorize(Roles = "Admin")]
-        //public IActionResult AssignServiceTypeToMechanic([FromBody] MechanicServiceType assignment)
-        //{
-        //    if (!ModelState.IsValid)
-        //        return BadRequest(ModelState);
-
-        //    bool exists = _context.MechanicServiceTypes
-        //        .Any(mst => mst.MechanicId == assignment.MechanicId && mst.ServiceTypeId == assignment.ServiceTypeId);
-
-        //    if (exists)
-        //        return Conflict(new { message = "This mechanic is already assigned to this service type." });
-
-        //    try
-        //    {
-        //        _context.MechanicServiceTypes.Add(assignment);
-        //        _context.SaveChanges();
-        //        return Ok(assignment);
-        //    }
-        //    catch (DbUpdateException ex)
-        //    {
-        //        return StatusCode(500, new { message = "Error assigning service type.", details = ex.InnerException?.Message });
-        //    }
-        //}
+      
 
         [HttpPost("assign-service-type")]
         [Authorize(Roles = "Admin")]

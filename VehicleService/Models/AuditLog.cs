@@ -2,6 +2,7 @@
 
 namespace VehicleService.Models
 {
+    //this store the update,delete add actions of admin and user in seperate table
     public class AuditLog
     {
         

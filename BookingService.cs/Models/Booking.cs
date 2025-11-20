@@ -17,6 +17,13 @@ namespace BookingService.cs.Models
         [Required(ErrorMessage = "ServiceCenterId is required")]
         public int ServiceCenterId { get; set; }
 
+      
+
+
+        [Required(ErrorMessage = "ServiceTypeId is required")]
+        public int ServiceTypeId { get; set; } // ✅ New field
+
+
         [Required(ErrorMessage = "Date is required")]
         public DateTime Date { get; set; }
 
@@ -24,8 +31,9 @@ namespace BookingService.cs.Models
         [StringLength(50, ErrorMessage = "TimeSlot cannot exceed 50 characters")]
         public string TimeSlot { get; set; }
 
-        [Required(ErrorMessage = "Status is required")]
+      
         [StringLength(20, ErrorMessage = "Status cannot exceed 20 characters")]
         public string Status { get; set; }
+
     }
 }

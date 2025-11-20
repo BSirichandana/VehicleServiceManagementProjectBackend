@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ServiceCenterService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a2f5adc7effff0cc0b20c7365ba7d671e645977")]
 [assembly: System.Reflection.AssemblyProductAttribute("ServiceCenterService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ServiceCenterService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -59,18 +59,6 @@
         }
       }
     },
-    "/api/ServiceCenter/centers": {
-      "get": {
-        "tags": [
-          "ServiceCenter"
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
     "/api/ServiceCenter/update-center/{id}": {
       "put": {
         "tags": [
@@ -190,18 +178,6 @@
         }
       }
     },
-    "/api/ServiceCenter/mechanics": {
-      "get": {
-        "tags": [
-          "ServiceCenter"
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
     "/api/ServiceCenter/update-mechanic/{id}": {
       "put": {
         "tags": [
@@ -313,18 +289,6 @@
               "format": "int32"
             }
           }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/ServiceCenter/service-types": {
-      "get": {
-        "tags": [
-          "ServiceCenter"
         ],
         "responses": {
           "200": {
@@ -488,6 +452,42 @@
           },
           "500": {
             "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/ServiceCenter/centers": {
+      "get": {
+        "tags": [
+          "ServiceCenter"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ServiceCenter/mechanics": {
+      "get": {
+        "tags": [
+          "ServiceCenter"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ServiceCenter/service-types": {
+      "get": {
+        "tags": [
+          "ServiceCenter"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
           }
         }
       }
