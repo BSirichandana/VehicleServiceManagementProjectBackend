@@ -1,6 +1,0 @@
-@VehicleServiceBookingProject_HostAddress = http://localhost:5285
-
-GET {{VehicleServiceBookingProject_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
